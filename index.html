@@ -1,0 +1,198 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ana Gissell Mejia</title>
+<link href="css/framework7.bundle.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+
+</head>
+
+<body>
+	
+	<div id="app">
+			
+		
+		<section class="panel panel-left panel-cover">
+			
+<div class="page" id="panel-page">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a class="link back">
+          <i class="icon icon-back"></i>
+
+        </a>
+      </div>
+      <div class="title">Panel / Side panels</div>
+    </div>
+  </div>
+  <div class="panel panel-left panel-cover panel-init" id="panel-nested" data-container-el="#panel-page">
+    <div class="page">
+      <div class="page-content">
+        <div class="block block-strong-ios block-outline-ios">
+          <p>This is page-nested Panel.</p>
+          <p><a class="panel-close">Close me</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-content">
+    
+    <div class="block block-strong inset">
+      <p class="grid grid-cols-2 grid-gap">
+        <a class="button button-round button-fill panel-open">Home</a>
+		<br>
+        <a class="button button-round button-fill panel-open" data-panel="right">Categorias</a>
+      </p>
+      <p>
+		<br>
+        <a class="button button-round button-fill panel-open" data-panel="#panel-nested">Favorites</a>
+		<br>
+		 <a class="button button-round button-fill panel-open" data-panel="#panel-nested"> My Orders</a>
+
+      </p>
+    </div>
+  </div>
+</div>
+		</section>
+		
+		<div class="view view-main view-init">
+        
+			<section data-name="home" class="page">
+
+			  <!-- Top Navbar -->
+			  <nav class="navbar">
+				<div class="navbar-bg"></div>
+				<div class="navbar-inner">
+					<div class="left">
+						<a href="#" class="link panel-open" data-panel="left">
+							<i class="material-icons">menu</i>
+						</a>
+					</div>
+					<div class="title">Food Orderr</div>
+					<div class="right">
+						Boton
+					</div>
+				</div>
+			  </nav>
+
+
+			  <section class="page-content" style="background-color: white;">
+
+
+				<div class="block">
+						<h2 style="color: black;">Popular Item</h2>
+						<div class="row">
+							<div class="col">
+								<div class="card" style="background-color: rgb(121, 120, 120); color: white; border-radius: 30px;">
+									<div class="card-content card-content-padding" style="text-align: center;">
+										<a href="/burger/"><img src="img/beef burgerr.jpg" alt="" width="100%" height="auto"></a>
+										<h3><a href="/burger/" style="color: white;">Big Mac </a></h3>
+										<h4><a href="/burger/" style="color: white;">hamburguesa clasica </a></h4>
+										<h2><span style="color: rgb(34, 33, 33);">$</span> 7.90</h2>
+									</div>
+								</div>
+							</div>
+							<div class="col">
+								<div class="card" style="background-color: rgb(122, 122, 122); color: white; border-radius: 30px;">
+									<div class="card-content card-content-padding" style="text-align: center;">
+										<img src="img/big mac.jpg" alt="" width="100%" height="auto">
+										<h3>Beef Burger</h3>
+										<h4><a href="/burger/" style="color: white;"> hamburguesa icónica</a></h4>
+										<h2><span style="color: rgb(34, 33, 33);">$</span> 7.90</h2>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="block">
+						<div class="row">
+							<div class="col">
+								<div class="card" style="border-radius: 30px; background-color: burlywood;">
+									<div class="card-content-padding">
+										<div class="row">
+											<div class="col">
+												<br>
+												<br>
+												<br>
+												<br>
+												<br>
+												<br>
+												<br>
+												<br>
+												<br>
+												<h2>Free Pizza<br><span style="color: rgb(211, 52, 52);">1 + 1 =1</span>
+												</h2>
+												<button class="col button button-fill button-round"
+													style="background-color: rgb(211, 52, 52);;">Order now</button>
+											</div>
+											<div class="col">
+												<img src="img/pizza.png" alt="" width="100%" height="auto">
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="block">
+						<h2 style="color: black;">Recomends Item</h2>
+						<div class="row">
+							<div class="col">
+								<div class="card" style="background-color: rgb(121, 120, 120); color: white; border-radius: 10px;">
+									<div class="card-content card-content-padding" style="text-align: center;">
+										<a href="/burger/"><img src="img/01bc6b5fce4499e144bc285fdfa10a46.jpg" alt="" width="40%" height="auto"></a>
+										<h3><a href="/burger/" style="color: white;">Big Mac </a></h3>
+										<h4><a href="/burger/" style="color: white;">hamburguesa para compartir</a></h4>
+										<h2><span style="color: rgb(34, 33, 33);">$</span> 7.90</h2>
+									</div>
+								</div>
+							</div>
+							
+						</div>
+					</div>
+
+
+
+				  
+				
+				    
+				    
+				  
+			  </section> <!--/page-content -->
+
+			</section> <!--/page -->
+			
+			
+			<div class="toolbar toolbar-bottom ">
+				<div class="toolbar-inner">
+				  <a href="/home/" class="link"><i class="material-icons">home</i></a>
+				  
+				  
+				</div>
+			</div>
+			
+		</div><!--/view -->
+		
+		
+		
+		
+	</div><!--/app -->
+	
+	
+	<script src="js/framework7.bundle.min.js"></script>
+	<script src="js/app.js"></script>
+	
+	
+	
+	
+	
+</body>
+</html>
